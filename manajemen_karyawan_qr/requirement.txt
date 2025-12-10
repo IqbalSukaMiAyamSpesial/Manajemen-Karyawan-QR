@@ -1,0 +1,7 @@
+streamlit
+pandas
+qrcode
+pyzbar
+opencv-python
+matplotlib
+openpyxl
